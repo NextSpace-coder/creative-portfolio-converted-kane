@@ -18,7 +18,7 @@ const ContactForm = () => {
                         <div className="col-md-6">
                             <div className="form-group">
                                 <label htmlFor="email">Email Address</label>
-                                <input type="email" id="email" name="email" className="form-control" defaultValue="" placeholder="hello@websitename.com" required="" data-error="Please enter your Email" />
+                                <input type="email" id="email" name="email" className="form-control" defaultValue="" placeholder="contact@example.com" required="" data-error="Please enter your Email" />
                                 <label htmlFor="email" className="for-icon"><i className="far fa-envelope"></i></label>
                                 <div className="help-block with-errors"></div>
                             </div>
